@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CODE QUEST | Shyamal's Interactive Digital World</title><meta name="description" content="Explore. Play. Code. Achieve.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Outfit:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="loader" role="status"><div class="bot"><i></i><i></i></div><p>Booting your adventure…</p><div class="bar"><span></span></div></div>
+<header><b>CODE QUEST</b><div class="bar" id="map" role="progressbar" aria-label="Adventure progress" aria-valuemin="1" aria-valuemax="9"><span></span></div><span id="lvl"></span><button id="mute" class="ghost" aria-pressed="false">Sound on</button></header>
+<main>
+<section class="screen">
+ <div class="symbols" aria-hidden="true"><span>{ }</span><span>&lt;/&gt;</span><span>;</span><span>=&gt;</span><span>#</span><span>( )</span></div>
+ <div class="bot big" aria-hidden="true"><i></i><i></i></div>
+ <h1 tabindex="-1">HEY, CODER! 👋</h1><p>Welcome to Shyamal’s Interactive Digital World. Explore. Play. Code. Achieve.</p><button data-next>Start Adventure</button></section>
+<section class="screen"><h2 tabindex="-1">How are you today? 😊</h2>
+ <div class="grid" id="moods"><button class="card">Awesome!</button><button class="card">Feeling Good!</button><button class="card">A Little Sleepy!</button><button class="card">Not Having My Best Day!</button></div>
+ <p id="moodMsg" class="say" aria-live="polite"></p><button data-next id="moodNext" hidden>Meet the developer</button></section>
+<section class="screen"><h2 tabindex="-1">Meet Shyamal</h2>
+ <div class="meet"><figure><img src="assets/profile.jpg" alt="Shyamal Mandal wearing glasses and a black shirt"><figcaption><b>Shyamal Mandal</b>BCA Student | Aspiring Web Developer</figcaption></figure>
+ <div class="glass"><h3>About me</h3><p>I’m a 5th semester BCA student from West Bengal, learning to build for the web.</p>
+ <h3>Skills</h3><ul class="chips skills"></ul>
+ <h3>Education</h3><p>BCA, Kingstone Educational Institute (MAKAUT), 2024–2027</p>
+ <h3>Coding journey</h3><ol><li>2021: Class 10, Ramakrishna Vivekananda Mission High School</li><li>2023: Class 12, same school</li><li>2024: Advance Diploma in IT, and started BCA</li></ol>
+ <p>Courses: Tata and Deloitte cybersecurity courses, Data Science Foundations Level 1.</p>
+ <h3>Projects</h3><p><a href="https://shyam-1920.github.io/ER-Form/" target="_blank" rel="noopener">College Event Registration Form</a></p></div></div>
+ <button data-next>Enter the Code Arena</button></section>
+<section class="screen"><h2 tabindex="-1">Code Arena 🎮</h2>
+ <div class="glass quiz"><p><b id="game"></b></p><p id="count"></p><div class="bar" id="qbar" aria-hidden="true"><span></span></div><p>Score: <b id="score">0</b></p>
+ <h3 id="q" tabindex="-1"></h3><pre id="code"></pre><div class="grid" id="opts"></div><p id="fb" class="say" aria-live="polite"></p>
+ <button id="nextQ" hidden>Next question</button> <button class="ghost" id="redo">Restart games</button></div></section>
+<section class="screen"><h2 tabindex="-1">Achievement unlocked 🏆</h2>
+ <div id="trophy" aria-hidden="true">🏆</div><h3 id="rank"></h3><p id="stats"></p><p id="champ" class="say"></p>
+ <div class="glass"><label for="name">Your name for the certificate (optional)</label><input id="name" maxlength="40" autocomplete="off"><button id="cert">Download Achievement Certificate</button></div>
+ <button data-next>Read your verdict</button></section>
+<section class="screen"><h2 tabindex="-1">The verdict 😂</h2><p id="funny" class="huge"></p><button data-next>Visit the Motivation Corner</button></section>
+<section class="screen"><h2 tabindex="-1">Motivation Corner ✨</h2><blockquote class="glass huge" id="quote" aria-live="polite"></blockquote><button class="ghost" id="newQ">New Quote</button> <button data-next>See projects and skills</button></section>
+<section class="screen"><h2 tabindex="-1">My projects and skills</h2>
+ <div class="grid"><a class="card" href="https://shyam-1920.github.io/ER-Form/" target="_blank" rel="noopener"><b>College Event Registration Form</b><br>A live web form project. Open it ↗</a><a class="card" href="https://github.com/SHYAM-1920" target="_blank" rel="noopener"><b>GitHub</b><br>See my code ↗</a></div>
+ <ul class="chips skills"></ul><p>Also: Git/GitHub, VS Code, MS Office, basic Data Structures, Cybersecurity Fundamentals.</p><button data-next>Finish the quest</button></section>
+<section class="screen"><h2 tabindex="-1">Hey, you made it to the end!</h2><p>Thanks for exploring my little digital world.</p><p class="huge">Keep Learning. Keep Building. Keep Smiling.</p>
+ <ul class="chips" id="links"><li><a href="https://github.com/SHYAM-1920" target="_blank" rel="noopener">GitHub</a></li><li><a href="mailto:shyamalmandal6427@gmail.com">shyamalmandal6427@gmail.com</a></li><li><a href="https://www.linkedin.com/in/shyamal-mandal-333752458/" target="_blank" rel="noopener">LinkedIn</a></li></ul>
+ <button id="again">Restart Adventure</button></section>
+</main><script src="script.js"></script></body></html>
